@@ -8,7 +8,7 @@ export default function Page() {
   const [texto, onChangeText] = React.useState('');
   const [number, onChangeNumber] = React.useState('');
   return (
-    <View>
+    <View style={styles.container}>
         <Text>Digite o ID do usuário e o limite</Text>
        <TextInput style={styles.input} onChangeText={onChangeText} value={texto}/>
        <Text>Digite o limite</Text>
@@ -23,8 +23,16 @@ export default function Page() {
 const styles = StyleSheet.create({
   input: {
     height: 40,
+    width: 200,
     borderColor: 'gray',
     borderWidth: 1,
+    marginBottom: 10,
+    paddingHorizontal: 10,
+
+  },
+  container: {    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
   },
 });
 
